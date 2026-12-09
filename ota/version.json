@@ -1,5 +1,5 @@
 {
-  "version": "2.48.0",
-  "bundleUrl": "",
-  "notes": "CK AquaVision PRO v2.48.0 — Canlı Güncelleme (OTA) altyapısı aktif."
+  "version": "2.48.1",
+  "bundleUrl": "https://github.com/kiliccemal8-svg/aquavision-pro/releases/download/ota-v2.48.1/bundle-v2.48.1.zip",
+  "notes": "4 renkli resmi Google logosu & Android giriş iyileştirmesi!"
 }
